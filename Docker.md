@@ -82,5 +82,12 @@ Voor Windows is de AMD64 de meest gebruikelijke.
 
 <img width="1917" height="1029" alt="image" src="https://github.com/user-attachments/assets/4fd28391-f91f-419a-8aea-95421089c0db" />
 
-3. Er begint normaal gezien rechts boven naast je account iets te downloaden
-<img width="1919" height="1026" alt="image" src="https://github.com/user-attachments/assets/1c8b0b9f-fb1f-4eb0-84c0-528067ec6365" />
+3. Er begint normaal gezien rechts boven iets te downloaden
+<img width="1683" height="901" alt="image" src="https://github.com/user-attachments/assets/771ae2c2-80a4-4cd0-a885-354c2b3e1611" />
+
+4. Van zodra dat klaar is klik je op die knop en klik je op de Docker Desktop Installer
+5. Daarna accepteer je dat deze app wijzingen aan uw apparaat brengt en ziet u normaal volgend scherm: 
+<img width="880" height="598" alt="image" src="https://github.com/user-attachments/assets/f36bb5a2-03a0-4ba4-bba1-7e4f41dcb9ae" />
+6. Vervolgens wacht u 5 min en ziet u volgend scherm: 
+<img width="881" height="605" alt="image" src="https://github.com/user-attachments/assets/fc3893fe-fbc8-4cd2-a571-6a03eb6dac7f" />
+
