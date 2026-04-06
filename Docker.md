@@ -79,4 +79,8 @@ Oplossing:
 2. Dan hover/klik je op de witte knop en kies je welk besturingssysteem je hebt zoals hieronder afgebeeld.
 
 Voor Windows is de AMD64 de meest gebruikelijke.
+
 <img width="1917" height="1029" alt="image" src="https://github.com/user-attachments/assets/4fd28391-f91f-419a-8aea-95421089c0db" />
+
+3. Er begint normaal gezien rechts boven naast je account iets te downloaden
+<img width="1919" height="1026" alt="image" src="https://github.com/user-attachments/assets/1c8b0b9f-fb1f-4eb0-84c0-528067ec6365" />
