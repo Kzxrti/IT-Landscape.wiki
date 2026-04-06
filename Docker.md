@@ -76,7 +76,7 @@ Oplossing:
 
 ## Installatie
 1. Eerst surf je naar https://www.docker.com/products/docker-desktop/
-2. Dan hover/klik je op de witte knop en kies je welk besturingssysteem je hebt zoals hieronder afgebeeld.
+2. Dan hover/klik je op de witte knop en kies je welk besturingssysteem je hebt zoals hieronder is afgebeeld.
 
 Voor Windows is de AMD64 de meest gebruikelijke.
 
