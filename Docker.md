@@ -75,3 +75,4 @@ Oplossing:
 * Geen "werkt om mijn computer" problemen meer
 
 ## Installatie
+1. Eerst surf je naar https://www.docker.com/products/docker-desktop/
