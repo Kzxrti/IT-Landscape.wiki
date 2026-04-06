@@ -33,4 +33,23 @@ Oplossing:
 
 >Docker stopt alles in een doos waardoor je snel kan starten
 
+### Historische context van Docker
+####1. Vóór Docker (jaren 2000-2012)
+
+* Toen Docker nog niet bestond draaiden applicaties meestal direct op fysieke servers of in virtuele machines(*) zoals VirtualBox.
+  * Voordeel: sterke isolatie
+  * Nadeel: zwaar, traag opstarten, veel resources nodig
+
+* Ondertussen ontstonden in Linux al concepten zoals containers via:
+  * LXC (Linux Containers)
+  Maar deze waren lastig te gebruiken en niet gestandaardiseerd.
+
+ (*)Een virtuele machine is software die een computer nabootst, zodat je meerdere besturingssystemen tegelijk op één fysieke computer kunt draaien.
+
+2. Ontstaan van Docker (2013)
+
+* Docker Inc. lanceerde Docker in 2013. Het maakte containers:
+  * lichtgewicht
+  * draagbaar
+  * eenvoudig te gebruiken
 
