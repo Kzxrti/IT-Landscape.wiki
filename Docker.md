@@ -1,15 +1,15 @@
-Wat is docker?
+## Wat is docker?
 
 Docker is een platform waar je gemakkelijk applicaties kunt opstarten en draaien in zogenaamde 'containers'. Het werkt overal onafhankelijk of je nu bv. een Windows of Apple computer gebruikt.
 
-Waarom wordt het gebruikt?
+#### Waarom wordt het gebruikt?
 1. Efficiënt
 1. Schaalbaar/draagbaar
 1. Eenvoudige configuratie
 1. Consisent en controle over resources
 1. Werkt overal
 
-Welke problemen lost het op?
+###  Welke problemen lost het op?
 
 **"Het werkt op mijn computer"**
 > Programma werkt bij jou, maar niet op een andere pc of server
@@ -22,6 +22,7 @@ Oplossing:
 > Je moet veel dingen installeren en instellen -> verwarrend
 
 Oplossing:
+
 > Met Docker start je alles met één simpel commando
 
 **Kost veel tijd om op te zetten**
@@ -29,9 +30,6 @@ Oplossing:
 
 Oplossing:
 
-Docker stopt alles in een doos waardoor je snel kan starten
+>Docker stopt alles in een doos waardoor je snel kan starten
 
-
-Verschil tussen Docker en een Virtuele Machine
-Kenmerk                                  Docker 			VM
 
