@@ -3,6 +3,6 @@ Welkom op deze wiki!
 
 
 Hier ga ik volgende topics uitleggen:
- > Docker
- > CMS
- > MongoDB
+ 1.  Docker
+ 1.  CMS
+ 1. MongoDB
