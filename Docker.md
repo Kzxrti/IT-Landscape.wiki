@@ -70,3 +70,5 @@ Oplossing:
 #### 2. Softwareontwikkeling
 * Je ontwikkelomgeving lijkt op de echte omgeving
 * Geen "werkt om mijn computer" problemen meer
+
+## Installatie
