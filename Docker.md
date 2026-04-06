@@ -2,7 +2,7 @@
 
 ***
 
-## Wat is docker?
+### Wat is docker?
 
 Docker is een platform waar je gemakkelijk applicaties kunt opstarten en draaien in zogenaamde 'containers'. Het werkt overal onafhankelijk of je nu bv. een Windows of Apple computer gebruikt.
 
@@ -35,6 +35,23 @@ Oplossing:
 Oplossing:
 
 >Docker stopt alles in een doos waardoor je snel kan starten
+
+### Woordenschat
+#### 1. Docker Image
+* Een image is een soort sjabloon of blauwdruk.
+
+Het bevat alles wat een programma nodig heeft om te draaien:
+* code
+* instellingen
+
+#### 2. Docker Container
+* Een container is wat je krijgt als je een image uitvoert.
+* Het is een draaiende, actieve omgeving waarin je app werkt.
+
+#### 3. Dockerfile
+* Een dockerfile is eigenlijk een soort van stappenplan waarin allerlei instructies staan hoe de image wordt gebouwt.
+* Hier komen we later op terug.
+
 
 ### Historische context van Docker
 #### 1. Vóór Docker (jaren 2000-2012)
@@ -89,9 +106,21 @@ Voor Windows is de AMD64 de meest gebruikelijke.
 <img width="1683" height="901" alt="image" src="https://github.com/user-attachments/assets/771ae2c2-80a4-4cd0-a885-354c2b3e1611" />
 
 4. Van zodra dat klaar is klik je op die knop en klik je op de Docker Desktop Installer
-5. Daarna accepteer je dat deze app wijzingen aan uw apparaat brengt en ziet u normaal volgend scherm: 
+5. Daarna accepteer je dat deze app wijzingen aan jouw apparaat brengt en zie je normaal volgend scherm: 
 <img width="880" height="598" alt="image" src="https://github.com/user-attachments/assets/f36bb5a2-03a0-4ba4-bba1-7e4f41dcb9ae" />
 
-6. Vervolgens wacht u 5 min en ziet u volgend scherm waarna u op close kan drukken. De installatie is gelukt!
+6. Vervolgens wacht je 5 min en zie je volgend scherm waarna je op close kan drukken. De installatie is gelukt!
 <img width="881" height="605" alt="image" src="https://github.com/user-attachments/assets/fc3893fe-fbc8-4cd2-a571-6a03eb6dac7f" />
+
+## Basiscommando's
+***
+
+Om de app te openen zoek je in de zoekbalk onderaan naar Docker Desktop en zie je volgend scherm: 
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/57e0f5cb-60be-41b1-bdd3-6d45dc084399" />
+Links zie je een navigatie naar allerlei aspecten zoals Images en Containers
+
+We gaan nu een image opstarten aan de hand van commando's in de command prompt. Hiervoor typ je in de zoekbalk 'cmd' en druk je op enter.
+
+
+
 
