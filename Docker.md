@@ -174,8 +174,9 @@ Je ziet normaal de container in de app:
 <img width="1348" height="753" alt="image" src="https://github.com/user-attachments/assets/d34cfcdd-d925-4871-98f2-f5df1329e616" />
 
 
-[Download het ZIP-bestand](http://localhost/assets/app.zip)
 
 
+
+[app (6).zip](https://github.com/user-attachments/files/26532151/app.6.zip)
 
 
