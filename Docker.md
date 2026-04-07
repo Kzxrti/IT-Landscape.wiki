@@ -142,7 +142,7 @@ RUN yarn install --production
 CMD ["node", "src/index.js"]
 
 Dan druk je links boven op bestand en daarna op opslaan als. Belangrijk is dat het bestand Dockerfile heet met hoofdletter en zonder extensie zoals .txt!! Het bestand moet worden opgeslagen in de map dat je net hebt uigepakt!: 
-<img width="1377" height="856" alt="image" src="https://github.com/user-attachments/assets/bce0f27e-d65d-4515-92ee-02a6b3d8176a" />
+<img width="939" height="583" alt="image" src="https://github.com/user-attachments/assets/326bb621-ee1f-4738-a639-4f57711f4603" />
 
 Bij mij heeft hij de .txt er toch bijgezet. Ga dan naar de verkenner en navigeer naar de map waar je het bestand hebt opgeslagen. Klik op het bestand waardoor het blauw wordt en daarna nog eens, nu kan de je .txt weghalen:
  
