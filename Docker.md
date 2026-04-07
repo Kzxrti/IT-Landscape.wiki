@@ -167,7 +167,7 @@ docker build -t image1 .
 Er begint normaal vanalles te downloaden zoals hieronder afgebeeld: 
 <img width="1919" height="670" alt="image" src="https://github.com/user-attachments/assets/54a0d78d-0868-4f08-8292-3a093fe484ab" />
 
-'docker build' betekent dat je een image wil aanmaken. Met de '-t' kan je de image een naam geven, ik heb het image1 genoemd. En de '.' betekent dat je het in de huidige folder wil aanmaken dus in de C:\demo\docker bij mij.
+'docker build' betekent dat je een image wil aanmaken. Met de '-t' kan je de image een naam geven, ik heb het image1 genoemd. En de '.' betekent dat je het in de huidige folder wil aanmaken dus in de C:\demo\Docker bij mij.
 
 Ga nu naar de Docker Desktop app en ga naar de Images links van het scherm. Daar zie je normaal je eerste image!
 
