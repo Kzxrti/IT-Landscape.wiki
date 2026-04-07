@@ -128,23 +128,6 @@ Geef aan waar je het bestand wil uitpakken.
 <img width="726" height="593" alt="image" src="https://github.com/user-attachments/assets/194fba63-4027-4cc8-bd74-4c1817b37b4c" />
 
 
-Dit doe je zo: 
-In de verkenner klik je eerst op het pad links bovenaan waardoor je het kan kopiëren: 
-<img width="1421" height="296" alt="image" src="https://github.com/user-attachments/assets/23d9b9f6-6622-4aec-aa8a-a6fe847d13d6" />
-
-Daarna ga je naar de command prompt en typ je het volgende: cd en kopieer je het pad
-
-
-
-
-
-
-
-
-
-
-
-
 We gaan nu een Dockerfile maken waar instaat hoe een image moet worden gebouwd. 
 Open hiervoor een tekst editor zoals kladblok en kopieer er het volgende in: 
 
@@ -194,10 +177,11 @@ Om nu een container te maken van die image typ je volgend commando:
 
 docker run -dp 3000:3000 image1  (naam van je image)
 
-'docker run' betekent een nieuwe container maken, '-d' betekent detached (in de achtergrond), de 'p 3000:3000' betekent koppel poort 3000 van de host aan poort 3000 in de container
+'docker run' betekent een nieuwe container maken en opstarten, '-d' betekent detached (in de achtergrond), de 'p 3000:3000' betekent koppel poort 3000 van de host aan poort 3000 in de container
 
 Je ziet normaal de container in de app: 
-<img width="1348" height="753" alt="image" src="https://github.com/user-attachments/assets/d34cfcdd-d925-4871-98f2-f5df1329e616" />
+<img width="1332" height="755" alt="image" src="https://github.com/user-attachments/assets/69ce9611-aab4-4c81-85d0-3e15dd600954" />
+
 
 
 
