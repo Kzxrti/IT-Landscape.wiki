@@ -402,7 +402,7 @@ Dit bestand gebruik je met Docker Compose om 2 containers tegelijk te starten:
 Als je dit commando uitvoert: docker compose up gebeurt er het volgende: 
 1. Downloaden van  mysql:5.7 en wordpress:latest
 2. Starten van database en wordpress container
-3. Verbinden met elkaar via hetzelfde netwerk
+3. Verbinding met elkaar via hetzelfde netwerk
 
 ### Resultaat?
 * Website beschikbaar op http://localhost:8000
