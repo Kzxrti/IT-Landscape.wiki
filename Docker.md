@@ -153,7 +153,7 @@ We gaan nu een image opstarten aan de hand van commando's in de command prompt. 
 
 Dit doe je zo: 
 In de verkenner klik je eerst op het pad links bovenaan waardoor je het kan kopiëren: 
-<img width="1421" height="296" alt="image" src="https://github.com/user-attachments/assets/23d9b9f6-6622-4aec-aa8a-a6fe847d13d6" />
+<img width="1420" height="429" alt="image" src="https://github.com/user-attachments/assets/d93d31a8-0a08-40d4-9738-d9b54162ba1c" />
 
 Daarna ga je naar de command prompt en typ je het volgende: cd en kopieer je het pad
 <img width="1919" height="446" alt="image" src="https://github.com/user-attachments/assets/2c8b7068-9bf7-4f3b-8103-c49b9b3a5dbc" />
