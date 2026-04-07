@@ -222,6 +222,10 @@ Om je image te verwijderen typ je volgend commando:
 
 docker rmi naam of docker rmi imageid
 
+De imageid vindt je terug met het docker images commando
+
+<img width="1910" height="446" alt="image" src="https://github.com/user-attachments/assets/e4405000-a8a6-4bb0-8eb5-05a8de99a3f6" />
+
 <img width="1919" height="228" alt="image" src="https://github.com/user-attachments/assets/aa0447f3-8c2f-43fb-944e-0a69bd7e1b0a" />
 
 En is je image verwijderd.
