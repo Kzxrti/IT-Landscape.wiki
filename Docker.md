@@ -117,9 +117,54 @@ Voor Windows is de AMD64 de meest gebruikelijke.
 
 Om de app te openen zoek je in de zoekbalk onderaan naar Docker Desktop en zie je volgend scherm: 
 <img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/57e0f5cb-60be-41b1-bdd3-6d45dc084399" />
-Links zie je een navigatie naar allerlei aspecten zoals Images en Containers
+Links zie je een navigatie naar allerlei aspecten zoals Images en Containers 
+
+We gaan nu een Dockerfile maken waar instaat hoe een image moet worden gebouwd. 
+Open hiervoor een tekst editor zoals kladblok en kopieer er het volgende in: 
+
+FROM node:18-alpine
+
+WORKDIR /app
+
+COPY . .
+
+RUN yarn install --production
+
+CMD ["node", "src/index.js"]
+
+Dan druk je links boven op bestand en daarna op opslaan als. Belangrijk is dat het bestand Dockerfile heet met hoofdletter en zonder extensie zoals .txt!! En kies je waar je de Dockerfile wil opslaan: 
+<img width="1377" height="856" alt="image" src="https://github.com/user-attachments/assets/bce0f27e-d65d-4515-92ee-02a6b3d8176a" />
+
+Bij mij heeft hij de .txt er toch bijgezet. Ga dan naar de verkenner en navigeer naar de map waar je het bestand hebt opgeslagen. Klik op het bestand waardoor het blauw wordt en daarna nog eens, nu kan de je .txt weghalen:
+ 
+<img width="813" height="164" alt="Schermafbeelding 2026-04-07 100816" src="https://github.com/user-attachments/assets/eb7054a1-0f51-4492-919f-add84eace957" />
+<img width="1018" height="477" alt="Schermafbeelding 2026-04-07 100826" src="https://github.com/user-attachments/assets/a4b949af-98b3-4ed5-a8b7-797d319d0888" />
 
 We gaan nu een image opstarten aan de hand van commando's in de command prompt. Hiervoor typ je in de zoekbalk 'cmd' en druk je op enter.
+
+Dit doe je zo: 
+In de verkenner klik je eerst op het pad links bovenaan waardoor je het kan kopiëren: 
+<img width="1421" height="296" alt="image" src="https://github.com/user-attachments/assets/23d9b9f6-6622-4aec-aa8a-a6fe847d13d6" />
+
+Daarna ga je naar de command prompt en typ je het volgende: cd C:\demo alles wat na de cd komt moet jouw pad voorstellen dat je zojuist hebt gekopieerd
+<img width="1919" height="446" alt="image" src="https://github.com/user-attachments/assets/2c8b7068-9bf7-4f3b-8103-c49b9b3a5dbc" />
+
+Nu zit je in de juiste map en kunnen we eindelijk een image aanmaken!
+
+Dit doe je met volgend commando: 
+
+docker build -t image1 .
+
+Er begint normaal vanalles te downloaden zoals hieronder afgebeeld: 
+<img width="1919" height="670" alt="image" src="https://github.com/user-attachments/assets/54a0d78d-0868-4f08-8292-3a093fe484ab" />
+
+'docker build' betekent dat je een image wil aanmaken. Met de '-t' kan je de image een naam geven, ik heb het image1 genoemd. En de '.' betekent dat je het in de huidige folder wil aanmaken dus in de C:\demo bij mij.
+
+Ga nu naar de Docker Desktop app en ga naar de Images links van het scherm. Daar zie je normaal je eerste image!
+
+<img width="1604" height="900" alt="image" src="https://github.com/user-attachments/assets/90cce63b-d9b3-4305-ae33-e2b0cc86a5e2" />
+
+
 
 
 
