@@ -302,3 +302,107 @@ Moest je nu dit commando uitvoeren docker build -t pythonimage . Gebeurt er dit:
 1. Installeert Python packages (RUN pip install ...)
 1. Kopieert je code (COPY . .)
 1. Maakt uiteindelijk een image genaamd pythonimage
+
+## Docker Compose
+***
+### Wat?
+Docker Compose is een tool waarmee je meerdere Docker-containers tegelijk kunt definiëren en starten met één configuratiebestand. 
+
+In plaats van telkens weer opnieuw een docker run commando uit te voeren voor elke nieuwe container kan je het vanaf nu via 1 commando doen waarmee je je hele applicatie beschrijft. Docker compose is gebaseerd op een YAML file en al die containers zitten op hetzelfde netwerk.
+
+### Waarvoor gebruikt?
+1.  Multi-container applicaties
+   * Bijvoorbeeld een webapp met een 
+      * backend(python, java)
+      * database(SQL, Oracle)
+      * frontend (javascript)
+2. Development omgeving
+   * Developers gebruiken het om
+      * snel een volledige omgeving op te zetten
+      * zonder alles lokaal te installeren (geen database downloaden bv)
+
+### Voorbeeld Docker Compose bestand (YAML file)
+docker-compose.yml
+
+<img width="524" height="492" alt="image" src="https://github.com/user-attachments/assets/ab0cc882-b8e4-4595-9ea1-6bed26097b5f" />
+
+Dit bestand gebruik je met Docker Compose om 2 containers tegelijk te starten:
+* database (MySQL)
+* website (WordPress)
+
+**version: '3.3'**
+* Versie van Docker Compose syntax
+* Bepaalt welke features beschikbaar zijn
+
+**services:**
+* Hier definieer je alle containers (services)
+
+**db:**
+
+  **image: mysql:5.7**
+* Gebruikt een bestaande MySQL image 
+* Versie 5.7
+
+**volumes:**
+  **- db_data:C:\Users\User\Desktop\dcompose**
+* Zorgt dat database data bewaard blijft
+* pad op je computer = opslaglocatie
+* Zonder dit ben je je data kwijt als container stopt
+
+**restart: always**
+* Container start automatisch opnieuw bij crash/reboot
+
+**environment:**
+
+  **MYSQL_ROOT_PASSWORD: rootwordpress**
+
+  **MYSQL_DATABASE: wordpress**
+
+  **MYSQL_USER: wordpress**
+
+  **MYSQL_PASSWORD: wordpress**
+* Dit maakt automatisch: 
+  * root wachtwoord
+  * database: wordpress
+  * gebruiker: wordpress
+
+**wordpress:**
+
+  **depends_on:**
+    **- db**
+* WordPress start pas nadat de database gestart is
+
+**image: wordpress:latest**
+* Gebruikt officiële WordPress image
+
+**ports:**
+  **- "8000:80"**
+* Verbindt poort 8000 (jouw pc) met poort 80 (container)
+* Website bereikbaar op http://localhost:8000
+
+**restart: always**
+* WordPress start automatisch opnieuw
+
+**environment:**
+
+  **WORDPRESS_DB_HOST: db:3306**
+
+  **WORDPRESS_DB_USER: wordpress**
+
+  **WORDPRESS_DB_PASSWORD: wordpress**
+* db = naam van de database service
+* Docker zorgt dat containers elkaar vinden via naam
+* WordPress connecteert zo met MySQL
+
+**volumes:**
+  **db_data:**
+* Definieert het volume dat hierboven gebruikt wordt
+
+### Wat gebeurt er als je dit runt?
+Als je dit commando uitvoert: docker compose up gebeurt er het volgende: 
+1. Downloaden van  mysql:5.7 en wordpress:latest
+2. Starten van database en wordpress container
+3. Verbinden met elkaar via hetzelfde netwerk
+
+### Resultaat?
+* Website beschikbaar op http://localhost:8000
