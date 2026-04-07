@@ -120,7 +120,21 @@ Om de app te openen zoek je in de zoekbalk onderaan naar Docker Desktop en zie j
 Links zie je een navigatie naar allerlei aspecten zoals Images en Containers 
 
 Download nu volgend zip bestand en pak het uit: 
-[Docker.zip](https://github.com/user-attachments/files/26532557/Docker.zip)
+[Docker.zip](https://github.com/user-attachments/files/26532956/Docker.zip)
+
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/e18a00f7-eaa1-4758-b52e-1f0b9db1ec68" />
+Geef aan waar je het bestand wil uitpakken.
+
+<img width="726" height="593" alt="image" src="https://github.com/user-attachments/assets/194fba63-4027-4cc8-bd74-4c1817b37b4c" />
+
+
+Dit doe je zo: 
+In de verkenner klik je eerst op het pad links bovenaan waardoor je het kan kopiëren: 
+<img width="1421" height="296" alt="image" src="https://github.com/user-attachments/assets/23d9b9f6-6622-4aec-aa8a-a6fe847d13d6" />
+
+Daarna ga je naar de command prompt en typ je het volgende: cd en kopieer je het pad
+
+
 
 
 
@@ -144,7 +158,7 @@ RUN yarn install --production
 
 CMD ["node", "src/index.js"]
 
-Dan druk je links boven op bestand en daarna op opslaan als. Belangrijk is dat het bestand Dockerfile heet met hoofdletter en zonder extensie zoals .txt!! En kies je waar je de Dockerfile wil opslaan: 
+Dan druk je links boven op bestand en daarna op opslaan als. Belangrijk is dat het bestand Dockerfile heet met hoofdletter en zonder extensie zoals .txt!! Het bestand moet worden opgeslagen in de map dat je net hebt uigepakt!: 
 <img width="1377" height="856" alt="image" src="https://github.com/user-attachments/assets/bce0f27e-d65d-4515-92ee-02a6b3d8176a" />
 
 Bij mij heeft hij de .txt er toch bijgezet. Ga dan naar de verkenner en navigeer naar de map waar je het bestand hebt opgeslagen. Klik op het bestand waardoor het blauw wordt en daarna nog eens, nu kan de je .txt weghalen:
