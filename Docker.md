@@ -146,7 +146,7 @@ Dit doe je zo:
 In de verkenner klik je eerst op het pad links bovenaan waardoor je het kan kopiëren: 
 <img width="1421" height="296" alt="image" src="https://github.com/user-attachments/assets/23d9b9f6-6622-4aec-aa8a-a6fe847d13d6" />
 
-Daarna ga je naar de command prompt en typ je het volgende: cd C:\demo alles wat na de cd komt moet jouw pad voorstellen dat je zojuist hebt gekopieerd
+Daarna ga je naar de command prompt en typ je het volgende: cd en kopieer je het pad
 <img width="1919" height="446" alt="image" src="https://github.com/user-attachments/assets/2c8b7068-9bf7-4f3b-8103-c49b9b3a5dbc" />
 
 Nu zit je in de juiste map en kunnen we eindelijk een image aanmaken!
@@ -164,7 +164,17 @@ Ga nu naar de Docker Desktop app en ga naar de Images links van het scherm. Daar
 
 <img width="1604" height="900" alt="image" src="https://github.com/user-attachments/assets/90cce63b-d9b3-4305-ae33-e2b0cc86a5e2" />
 
+Om nu een container te maken van die image typ je volgend commando: 
 
+docker run -dp 3000:3000 image1  (naam van je image)
+
+'docker run' betekent een nieuwe container maken, '-d' betekent detached (in de achtergrond), de 'p 3000:3000' betekent koppel poort 3000 van de host aan poort 3000 in de container
+
+Je ziet normaal de container in de app: 
+<img width="1348" height="753" alt="image" src="https://github.com/user-attachments/assets/d34cfcdd-d925-4871-98f2-f5df1329e616" />
+
+
+[Download het ZIP-bestand](http://localhost/assets/app.zip)
 
 
 
