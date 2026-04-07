@@ -231,9 +231,74 @@ De imageid vind je terug met het docker images commando
 En is je image verwijderd.
 
 
+## Dockerfile
+***
+Een dockerfile is zoals eerder gezegd een bestand vol met instructies hoe een image moet worden gemaakt. Zonder een dockerfile kan een image niet gemaakt worden. We hebben het al eerder gebruikt om onze image te bouwen. Nu leg ik stap voor stap uit wat er allemaal in zo'n bestand staat wat het concept veel duidelijker gaat maken.
+
+<img width="821" height="675" alt="image" src="https://github.com/user-attachments/assets/ee5d5bc0-099b-4fcf-9e69-49f58534e8eb" />
+
+**FROM python:3.9-slim-buster**
+
+* Start met een lichte versie van Python 3.9
+* slim-buster = kleinere image, minder opslag nodig
+* Alles wat volgt “bouwt bovenop” deze image
+
+**WORKDIR /app**
+
+* Werkmap in de container
+* Alle volgende commando’s gebeuren in /app
+
+**COPY requirements.txt .**
+
+* Kopieer dependencies-bestand
+* Alleen requirements.txt eerst
+
+**RUN pip install --no-cache-dir -r requirements.txt**
+
+* Installeer Python packages
+* --no-cache-dir -> maakt de image kleiner
+
+**COPY . .**
+
+* Kopieert alle code
+* Kopieert jouw Python-bestanden (app.py, templates, etc.)
+* Eerst dependencies installeren, dan code kopiëren -> sneller bouwen bij codewijzigingen
 
 
+**ENV FLASK_APP=app.py**
+
+**ENV FLASK_RUN_HOST=0.0.0.0**
+
+**ENV FLASK_RUN_PORT=5000**
+
+* FLASK_APP -> welk bestand Flask gebruikt
+* FLASK_RUN_HOST -> toegankelijk vanaf buiten container
+* FLASK_RUN_PORT -> poort waarop Flask draait
 
 
+**EXPOSE 5000**
 
+* Exposeert poort 5000
+* Docker weet welke poort de app gebruikt
 
+**CMD ["gunicorn", "--bind", "0.0.0.0:5000", "app:app"]**
+
+* Startcommando van de container
+* Gunicorn start de Flask-app op poort 5000
+
+**LABEL maintainer="Your Name <your.email@example.com>"**
+
+**LABEL version="1.0"**
+
+**LABEL description="Dockerfile for a Python Flask application with gunicorn"**
+
+* Optioneel, maar handig voor documentatie
+* Wie onderhoudt deze image, versie, korte beschrijving
+
+Moest je nu dit commando uitvoeren docker build -t pythonimage . Gebeurt er dit:
+
+1. Docker leest elke regel van de Dockerfile
+1. Maakt lagen per instructie (FROM, RUN, COPY, enz.)
+1. Installeert Python packages (RUN pip install ...)
+1. Kopieert je code (COPY . .)
+1. Maakt uiteindelijk een image genaamd pythonimage
