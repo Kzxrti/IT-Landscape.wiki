@@ -119,6 +119,18 @@ Om de app te openen zoek je in de zoekbalk onderaan naar Docker Desktop en zie j
 <img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/57e0f5cb-60be-41b1-bdd3-6d45dc084399" />
 Links zie je een navigatie naar allerlei aspecten zoals Images en Containers 
 
+Download nu volgend zip bestand en pak het uit: 
+[Docker.zip](https://github.com/user-attachments/files/26532557/Docker.zip)
+
+
+
+
+
+
+
+
+
+
 We gaan nu een Dockerfile maken waar instaat hoe een image moet worden gebouwd. 
 Open hiervoor een tekst editor zoals kladblok en kopieer er het volgende in: 
 
@@ -178,5 +190,5 @@ Je ziet normaal de container in de app:
 
 
 
-[Docker.zip](https://github.com/user-attachments/files/26532557/Docker.zip)
+
 
