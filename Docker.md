@@ -328,7 +328,8 @@ docker-compose.yml
 
 Dit bestand gebruik je met Docker Compose om 2 containers tegelijk te starten:
 * database (MySQL)
-* website (WordPress)
+* website (WordPress(*))
+(*) WordPress is een CMS. Hierover later meer.
 
 **version: '3.3'**
 * Versie van Docker Compose syntax
