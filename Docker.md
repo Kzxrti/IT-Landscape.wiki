@@ -156,7 +156,7 @@ In de verkenner klik je eerst op het pad links bovenaan waardoor je het kan kopi
 <img width="1420" height="429" alt="image" src="https://github.com/user-attachments/assets/d93d31a8-0a08-40d4-9738-d9b54162ba1c" />
 
 Daarna ga je naar de command prompt en typ je het volgende: cd en kopieer je het pad
-<img width="1919" height="446" alt="image" src="https://github.com/user-attachments/assets/2c8b7068-9bf7-4f3b-8103-c49b9b3a5dbc" />
+<img width="1919" height="98" alt="image" src="https://github.com/user-attachments/assets/b6437640-592f-4f7d-81f1-9b42be5fbd27" />
 
 Nu zit je in de juiste map en kunnen we eindelijk een image aanmaken!
 
@@ -180,8 +180,51 @@ docker run -dp 3000:3000 image1  (naam van je image)
 'docker run' betekent een nieuwe container maken en opstarten, '-d' betekent detached (in de achtergrond), de 'p 3000:3000' betekent koppel poort 3000 van de host aan poort 3000 in de container
 
 Je ziet normaal de container in de app: 
-<img width="1332" height="755" alt="image" src="https://github.com/user-attachments/assets/69ce9611-aab4-4c81-85d0-3e15dd600954" />
 
+<img width="831" height="466" alt="image" src="https://github.com/user-attachments/assets/e7775f8d-c189-4879-8c15-4bb00c6dbb35" />
+
+
+Om de container te stoppen typen we eerst volgend commando:
+
+docker ps
+
+<img width="1918" height="210" alt="image" src="https://github.com/user-attachments/assets/f47193ba-0295-43dc-9b15-894de2fd8839" />
+
+Met dit commando zie je alle containers die momenteel draaien.
+
+Vooral het container id is belangrijk om te weten. Hiermee kan je de container laten stoppen en eventueel ook verwijderen.
+
+Om de container te stoppen typ je dit commando:
+
+docker stop containerid
+<img width="1919" height="307" alt="image" src="https://github.com/user-attachments/assets/1daadbbf-0200-49c6-9ce9-1d2aecbb46c3" />
+
+Je kan de (bestaande) container gemakkelijk terug starten met volgend commando:
+
+docker start containerid
+
+<img width="1919" height="235" alt="image" src="https://github.com/user-attachments/assets/a0396f06-0d2b-44e1-9f3e-8ee1bb3b9081" />
+
+We gaan de container terug stoppen en dan verwijderen met dit commando:
+
+docker rm containerid
+
+Je ziet dat de container effectief verwijderd is geweest:
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/b4181e7f-ee7f-4cd6-a246-df10dc6639d5" />
+
+Als je container nog draaiende is kan je het ook verwijderen met één commando:
+
+docker rm -f containerid
+
+-f staat voor force
+
+Om je image te verwijderen typ je volgend commando:
+
+docker rmi naam of docker rmi imageid
+
+<img width="1919" height="228" alt="image" src="https://github.com/user-attachments/assets/aa0447f3-8c2f-43fb-944e-0a69bd7e1b0a" />
+
+En is je image verwijderd.
 
 
 
