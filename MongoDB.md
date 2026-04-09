@@ -32,3 +32,8 @@ Hieronder een simpel voorbeeld van hoe zo'n JSON bestand er uit kan zien:
    * Voor websites met veel content
       * Artikelen, blogs, media
       * Dynamische pagina’s
+
+## Instructies opzetten mongoDB via Docker
+***
+
+
