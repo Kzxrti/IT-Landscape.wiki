@@ -115,6 +115,8 @@ services:
 
       - mongodb
 
+Hier had ik mongodb2 gebruikt als naam ipv mongodb om naamconflicten te vermijden. Normaal gezien zorgt dat niet voor conflicten omdat we de container nu eerst verwijderen met docker compose down.
+
 Daarna keer je terug naar de command prompt en typ je weer docker-compose up -d in de map waar het bestand is opgeslagen: 
 <img width="1914" height="234" alt="image" src="https://github.com/user-attachments/assets/8b1364a1-3882-4df2-af7f-dc0da8fb96cf" />
 
