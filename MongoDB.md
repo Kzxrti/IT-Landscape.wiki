@@ -37,36 +37,26 @@ Hieronder een simpel voorbeeld van hoe zo'n JSON bestand er uit kan zien:
 ***
 Eerst zet je deze informatie in een bestand (kladblok) en sla je het op met als naam docker-compose.yml:
 
-version: '3.8'
+version: "3.8"
 
 services:
-
   mongodb:
-
     image: mongo:6
-
     container_name: mongodb
-
     restart: always
 
     ports:
-
       - "27017:27017"
 
     environment:
-
       MONGO_INITDB_ROOT_USERNAME: admin
-
       MONGO_INITDB_ROOT_PASSWORD: secret
 
     volumes:
-
       - mongo_data:/data/db
 
 volumes:
-
   mongo_data:
-
 
 Daarna ga je naar de command prompt (cmd typen in zoekbalk) en navigeer je naar de map waar je dit bestand hebt opgeslagen.
 
@@ -130,7 +120,7 @@ Daarna keer je terug naar de command prompt en typ je weer docker-compose up -d 
 
 Vervolgens surf je naar http://localhost:8081
 
-Als hij de pagina niet vindt moet je even wachten.
+Als hij de pagina niet vindt moet je even wachten. Het kan een tijdje duren voor de databank is geladen.
 
 Om zeker te zijn dat de container draait kun je weer volgend commando invoeren:
 <img width="1914" height="233" alt="image" src="https://github.com/user-attachments/assets/0d8fa604-e159-4a6b-a46f-1abe8990140c" />
@@ -156,7 +146,7 @@ Ik heb een nieuwe databank gemaakt met volgende data:
 Nu ga je naar de cmd en typ je volgend commando om er een backup van te maken:
 <img width="1919" height="300" alt="image" src="https://github.com/user-attachments/assets/937443be-616b-4a85-9bec-f5863e66808d" />
 
-Je zit in jouw map het backup.archive bestand:
+Je ziet in jouw map het backup.archive bestand:
 <img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/55a5e2a1-a120-499b-bc29-12eac2a0f1ed" />
 
 
@@ -166,7 +156,7 @@ Nu verwijder je de data in de mongo express.
 En typ je volgend commando:
 <img width="1919" height="491" alt="image" src="https://github.com/user-attachments/assets/989453e8-96fe-4d36-b37c-c96cab5e1168" />
 
-Als je nu terug naar de databank gaat en de pagina herlaadt staat de data erweer!
+Als je nu terug naar de databank gaat en de pagina herlaadt staat de data er weer! Dit geldt ook voor hele databanken.
 <img width="1919" height="973" alt="image" src="https://github.com/user-attachments/assets/1917e7c4-fac4-42c8-a62d-6b9ba8731140" />
 
 Nu staat al je data op een backup op jouw computer.
@@ -193,9 +183,9 @@ services:
 
       - "27017:27017"
 
-**    volumes:**
+    volumes:
 
-      **- mongo_data:/data/db**
+      - mongo_data:/data/db
 
 
 
@@ -219,9 +209,9 @@ services:
 
       - mongodb
 
-**volumes:**
+volumes:
 
-  **mongo_data:**
+  mongo_data:
 
 Verwijder de container en start het terug op:
 
@@ -243,7 +233,7 @@ Je ziet dat jouw aangemaakte databank nog bestaat!
 
 Let op!
 
-Als je nu je aangemaakte databank verwijdert, en de container heropstart of verwijdert en terug aanmaakt is de databank nog steeds weg.
+Als je nu je aangemaakte databank verwijdert, en de container heropstart of verwijdert en terug aanmaakt is de databank nog altijd weg.
 
 Docker volumes maakt niet automatisch een backup aan. Daarvoor moet je dus nog steeds een backup maken zoals eerder uitgelegd.
 
