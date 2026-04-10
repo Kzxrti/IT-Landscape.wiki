@@ -85,6 +85,58 @@ Met onderstaande commando's kan je de MongoDB stoppen, starten, herstarten en ve
 
 Om het te verwijderen moet je ze eerst stoppen natuurlijk. Stoppen en verwijderen kan met één commando: docker stop mongodb && docker rm mongodb of zoals eerder uitgelegd met docker rm -f mongodb.
 
+We gaan nu wat beheerssoftware installeren om zo onze databank te kunnen beheren.
+
+We gaan gebruik maken van Mongo Express
+
+Eerst overschrijf je het docker-compose.yml bestand met volgende inhoud: 
+
+version: "3.8"
+
+services:
+
+  mongodb:
+
+    image: mongo
+
+    container_name: mongodb2
+
+    ports:
+
+      - "27017:27017"
+
+  mongo-express:
+
+    image: mongo-express
+
+    container_name: mongo-ui2
+
+    ports:
+
+      - "8081:8081"
+
+    environment:
+
+      ME_CONFIG_MONGODB_SERVER: mongodb
+
+      ME_CONFIG_BASICAUTH: "false"
+
+    depends_on:
+
+      - mongodb
+
+Daarna keer je terug naar de command prompt en typ je weer docker-compose up -d in de map waar het bestand is opgeslagen: 
+<img width="1914" height="234" alt="image" src="https://github.com/user-attachments/assets/8b1364a1-3882-4df2-af7f-dc0da8fb96cf" />
+
+Vervolgens surf je naar http://localhost:8081
+
+Als hij de pagina niet vindt moet je even wachten.
+
+Om zeker te zijn dat de container draait kun je weer volgend commando invoeren:
+<img width="1914" height="233" alt="image" src="https://github.com/user-attachments/assets/0d8fa604-e159-4a6b-a46f-1abe8990140c" />
+
+Je ziet normaal volgend scherm op de website:
+<img width="1919" height="912" alt="image" src="https://github.com/user-attachments/assets/a3905973-b6e6-481d-827b-cf2bed0e24ef" />
 
 
 
