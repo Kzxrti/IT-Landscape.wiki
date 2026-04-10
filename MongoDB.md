@@ -145,6 +145,9 @@ https://github.com/user-attachments/assets/e60b38d2-daa0-4f43-b49a-a11d12f05578
 
 https://github.com/user-attachments/assets/f718e2b3-8800-4a08-a80e-504f1926d1f7
 
+## Beheer MongoDB
+***
+
 **Backup van data**
 
 Ik heb een nieuwe databank gemaakt met volgende data:
