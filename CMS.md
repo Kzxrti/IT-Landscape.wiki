@@ -134,7 +134,7 @@ Structuur -> inhoudstypen en heb ik opleiding toegevoegt
 Dan heb ik een veld school gemaakt en heb ik de body verwijdert
 <img width="1919" height="962" alt="Schermafbeelding 2026-05-10 155117" src="https://github.com/user-attachments/assets/62d00fb5-b238-405b-96fe-3df9569b7846" />
 
-Bij inhoud heb ik dan mijn opleidingen toegevoegt.
+Bij inhoud heb ik dan mijn opleidingen toegevoegt. Bij titel heb ik de richting ingevuld.
 <img width="1919" height="966" alt="Schermafbeelding 2026-05-10 155446" src="https://github.com/user-attachments/assets/0d9f3a0c-b0dd-4b89-abee-7e6dbb81182c" />
 
 Structuur -> overzichten toevoegen
