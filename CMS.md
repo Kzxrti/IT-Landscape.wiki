@@ -118,6 +118,30 @@ Er begint vanalles te installeren en zodra dat klaar krijg je dit te zien:
 **8. Bij stap 7 vul je nog enkele gegevens in en daarna kan je beginnen met je eigen website!**
 <img width="1915" height="968" alt="image" src="https://github.com/user-attachments/assets/5de687c7-942f-442b-ba29-94186e10cf0a" />
 
+# CV maken in Drupal
+Eerst heb ik de inhoud van de home pagina aangepast door bij inhoud op artikel te klikken en iets toe te voegen: 
+<img width="1919" height="978" alt="Schermafbeelding 2026-05-10 143843" src="https://github.com/user-attachments/assets/13a00133-9d1b-4921-b853-0ce21200c81e" />
+
+Daarna heb ik een tweede pagina toegevoegd voor mijn CV door op eenvoudige pagina te klikken.
+Hier heb ik links bij menu-instellingen de optie aangeklikt om het bij de navigatiebalk te zetten.
+<img width="1918" height="968" alt="Schermafbeelding 2026-05-10 144544" src="https://github.com/user-attachments/assets/d0373965-e899-454b-baf6-e182482cd51c" />
+
+Dan heb ik deze pagina bewerkt en volgende inhoud ingezet
+<img width="1230" height="365" alt="Schermafbeelding 2026-05-10 145834" src="https://github.com/user-attachments/assets/935f2e02-411e-47c1-9774-7109f1fdb448" />
+
+Structuur -> inhoudstypen en heb ik opleiding toegevoegt
+<img width="1912" height="848" alt="Schermafbeelding 2026-05-10 155031" src="https://github.com/user-attachments/assets/4b2b74f5-2181-439b-b23a-8e8cc766c22c" />
+Dan heb ik een veld school gemaakt en heb ik de body verwijdert
+<img width="1919" height="962" alt="Schermafbeelding 2026-05-10 155117" src="https://github.com/user-attachments/assets/62d00fb5-b238-405b-96fe-3df9569b7846" />
+
+Bij inhoud heb ik dan mijn opleidingen toegevoegt.
+<img width="1919" height="966" alt="Schermafbeelding 2026-05-10 155446" src="https://github.com/user-attachments/assets/0d9f3a0c-b0dd-4b89-abee-7e6dbb81182c" />
+
+Structuur -> overzichten toevoegen
+Hier heb ik een blok van inhoudstype opleiding gemaakt
+<img width="1919" height="966" alt="Schermafbeelding 2026-05-10 155446" src="https://github.com/user-attachments/assets/5085aa8c-4869-451b-915a-5a2da2104ac2" />
+
+
 
 
 CV
