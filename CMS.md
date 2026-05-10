@@ -141,6 +141,22 @@ Structuur -> overzichten toevoegen
 Hier heb ik een blok van inhoudstype opleiding gemaakt
 <img width="1919" height="966" alt="Schermafbeelding 2026-05-10 155446" src="https://github.com/user-attachments/assets/5085aa8c-4869-451b-915a-5a2da2104ac2" />
 
+Bij velden toevoegen heb ik school toegevoegt
+<img width="1919" height="914" alt="Schermafbeelding 2026-05-10 155922" src="https://github.com/user-attachments/assets/51d88606-c05a-466d-932f-79d459d35c0a" />
+
+Structuur -> blokindeling en daar heb ik deze blok onder inhoud toegevoegt
+<img width="1102" height="501" alt="Schermafbeelding 2026-05-10 160246" src="https://github.com/user-attachments/assets/36ac5833-8cb2-42da-9ef9-0fe4805342c1" />
+
+De blok stond nu op de CV pagina
+<img width="234" height="413" alt="Schermafbeelding 2026-05-10 161859" src="https://github.com/user-attachments/assets/f8937b80-3268-47fb-86bc-261ac4a5bcd6" />
+
+Ik heb exact hetzelfde gedaan voor eigenschappen, contact en hobby's.
+
+Dit was het eindresultaat:
+<img width="1233" height="844" alt="Schermafbeelding 2026-05-10 161621" src="https://github.com/user-attachments/assets/342727a2-87db-45bf-b506-48ddcea5bc30" />
+
+
+
 
 
 
