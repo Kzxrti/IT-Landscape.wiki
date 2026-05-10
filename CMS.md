@@ -139,7 +139,7 @@ Bij inhoud heb ik dan mijn opleidingen toegevoegt.
 
 Structuur -> overzichten toevoegen
 Hier heb ik een blok van inhoudstype opleiding gemaakt
-<img width="1919" height="966" alt="Schermafbeelding 2026-05-10 155446" src="https://github.com/user-attachments/assets/5085aa8c-4869-451b-915a-5a2da2104ac2" />
+<img width="1919" height="959" alt="Schermafbeelding 2026-05-10 155812" src="https://github.com/user-attachments/assets/be4d74a0-bfc1-4d7b-a303-744d23b85539" />
 
 Bij velden toevoegen heb ik school toegevoegt
 <img width="1919" height="914" alt="Schermafbeelding 2026-05-10 155922" src="https://github.com/user-attachments/assets/51d88606-c05a-466d-932f-79d459d35c0a" />
@@ -157,9 +157,3 @@ Dit was het eindresultaat:
 
 
 
-
-
-
-CV
-Eindresultaat:
-<img width="979" height="908" alt="image" src="https://github.com/user-attachments/assets/2f948ff6-e062-4b5a-bb2c-cb30f9ec6d6b" />
