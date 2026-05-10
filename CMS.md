@@ -131,6 +131,7 @@ Dan heb ik deze pagina bewerkt en volgende inhoud ingezet
 
 Structuur -> inhoudstypen en heb ik opleiding toegevoegt
 <img width="1912" height="848" alt="Schermafbeelding 2026-05-10 155031" src="https://github.com/user-attachments/assets/4b2b74f5-2181-439b-b23a-8e8cc766c22c" />
+
 Dan heb ik een veld school gemaakt en heb ik de body verwijdert
 <img width="1919" height="962" alt="Schermafbeelding 2026-05-10 155117" src="https://github.com/user-attachments/assets/62d00fb5-b238-405b-96fe-3df9569b7846" />
 
@@ -148,6 +149,7 @@ Structuur -> blokindeling en daar heb ik deze blok onder inhoud toegevoegt
 <img width="1102" height="501" alt="Schermafbeelding 2026-05-10 160246" src="https://github.com/user-attachments/assets/36ac5833-8cb2-42da-9ef9-0fe4805342c1" />
 
 De blok stond nu op de CV pagina
+
 <img width="234" height="413" alt="Schermafbeelding 2026-05-10 161859" src="https://github.com/user-attachments/assets/f8937b80-3268-47fb-86bc-261ac4a5bcd6" />
 
 Ik heb exact hetzelfde gedaan voor eigenschappen, contact en hobby's.
