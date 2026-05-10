@@ -106,9 +106,17 @@ volumes:
 **5. Je navigeert naar de folder waar je het .yml bestand hebt opgeslagen en daar typ je vervolgens docker compose up -d**
 <img width="962" height="83" alt="image" src="https://github.com/user-attachments/assets/ded0e4bb-f4e9-4267-873a-39fb81557ac8" />
 
+Er begint vanalles te installeren en zodra dat klaar krijg je dit te zien:
+<img width="1440" height="68" alt="image" src="https://github.com/user-attachments/assets/c89c6079-e477-4046-b2ab-127dd6d84787" />
 
+**6. Je surft nu naar localhost:8080 en daar krijg je normaal volgend scherm te zien:**
+<img width="1809" height="918" alt="image" src="https://github.com/user-attachments/assets/7635d3ac-eba5-49aa-8790-eeb6a01c33f2" />
 
+**7. Bij stap 4 vul je volgende gegevens in en bij wachtwoord schrijf je ook drupal**
+<img width="1623" height="967" alt="Schermafbeelding 2026-05-10 141856" src="https://github.com/user-attachments/assets/082aace3-cf75-46d9-b013-861614f13ce9" />
 
+**8. Bij stap 7 vul je nog enkele gegevens in en daarna kan je beginnen met je eigen website!**
+<img width="1915" height="968" alt="image" src="https://github.com/user-attachments/assets/5de687c7-942f-442b-ba29-94186e10cf0a" />
 
 
 
