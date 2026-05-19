@@ -20,7 +20,7 @@ De repo was met hoofdletters maar toen merkte ik problemen dus heb ik alles naar
 <img width="1573" height="534" alt="Schermafbeelding 2026-05-19 144138" src="https://github.com/user-attachments/assets/3e515875-0221-4470-b941-f988b0b6959d" />
 
 Dit was het resultaat: 
-<img width="1919" height="951" alt="Schermafbeelding 2026-05-19 144431" src="https://github.com/user-attachments/assets/429558d3-e091-48cd-9b03-001a21c53ede" />
+<img width="1919" height="369" alt="image" src="https://github.com/user-attachments/assets/0dd46636-bf21-41bf-a9b9-3a7027944442" />
 
 **5. Dan heb ik deze bestanden gepusht naar github:**
 
@@ -36,3 +36,26 @@ En was het ook effectief op github:
 
 Op lijn 29 en 33 zie je dat ik de repository naam gehardcoded heb. Dit komt omdat hij telkens een error gaf bij het feit dat mijn username met een hoofdletter begint: Kzxrti. 
 <img width="1142" height="170" alt="image" src="https://github.com/user-attachments/assets/745abf9a-2ec5-41a5-abca-b942daf69737" />
+
+**7. Volgende commandos zijn uitgevoerd geweest:**
+<img width="924" height="495" alt="Schermafbeelding 2026-05-19 161148" src="https://github.com/user-attachments/assets/4334fbcd-7265-4054-b404-9978b7fbc2b2" />
+
+En stond het weer op github:
+<img width="1916" height="915" alt="image" src="https://github.com/user-attachments/assets/34f87291-e66d-43a9-8550-c05faefdf8e7" />
+
+Je ziet bij de repository/actions dat het succesvol gebeurt is:
+<img width="1604" height="546" alt="image" src="https://github.com/user-attachments/assets/55b0f92a-0517-46c6-9778-da8c9154bff8" />
+
+Bij de packages zie je de image die ik had aangemaakt: 
+
+<img width="397" height="567" alt="image" src="https://github.com/user-attachments/assets/e86c7b7d-7dbf-4758-b71a-fc69da4246a6" />
+<img width="1338" height="635" alt="Schermafbeelding 2026-05-19 170050" src="https://github.com/user-attachments/assets/d3bae230-c7a2-45e7-b315-c7b1eb8a6b7e" />
+
+Ik had nu iets aangepast in de app.js en zie je dat hij een nieuwe image had aangemaakt:
+<img width="1499" height="696" alt="Schermafbeelding 2026-05-19 170434" src="https://github.com/user-attachments/assets/4134849b-ba5a-46cf-9def-fee32e15f2c3" />
+
+Bij de actions staat hij tevens genoteerd: 
+<img width="854" height="481" alt="image" src="https://github.com/user-attachments/assets/6e4236ff-9d05-432c-b9ff-aaf3f75810ea" />
+
+<img width="1050" height="462" alt="image" src="https://github.com/user-attachments/assets/43ba9059-56fa-4230-a1d6-cac17a456b07" />
+
