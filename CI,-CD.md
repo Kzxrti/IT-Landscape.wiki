@@ -54,6 +54,9 @@ Bij de packages zie je de image die ik had aangemaakt:
 Ik had nu iets aangepast in de app.js en zie je dat hij een nieuwe image had aangemaakt:
 <img width="1499" height="696" alt="Schermafbeelding 2026-05-19 170434" src="https://github.com/user-attachments/assets/4134849b-ba5a-46cf-9def-fee32e15f2c3" />
 
+<img width="1814" height="554" alt="image" src="https://github.com/user-attachments/assets/45513ba1-8414-4bc5-a6f9-cb170498e60c" />
+
+
 Bij de actions staat hij tevens genoteerd: 
 <img width="854" height="481" alt="image" src="https://github.com/user-attachments/assets/6e4236ff-9d05-432c-b9ff-aaf3f75810ea" />
 
