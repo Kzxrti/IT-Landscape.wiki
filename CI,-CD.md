@@ -1,4 +1,21 @@
-CI CD
+# Inleiding CI/CD
+### Wat betekent CI/CD?
+**CI = Continuous Integration**
+
+Bij Continuous Integration voegen ontwikkelaars hun code regelmatig samen in een gedeelde codebase. Elke wijziging wordt automatisch getest en gecontroleerd.
+
+Typische stappen:
+
+1. Ontwikkelaar schrijft code
+1. Code wordt naar een repository gestuurd (bijv. Github)
+1. Automatische build start
+1. Tests draaien automatisch
+1. Problemen worden direct gemeld
+
+Doel:
+* fouten vroeg ontdekken
+* conflicten tussen codewijzigingen verminderen
+* stabiele software behouden
 
 # Aanpak Deel 1
 **1. Eerst heb ik een nieuwe repo gemaakt op Github en daarna heb ik die lokaal gecloned.**
