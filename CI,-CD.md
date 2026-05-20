@@ -1,4 +1,6 @@
 # Inleiding CI/CD
+***
+
 ### Wat betekent CI/CD?
 **CI = Continuous Integration**
 
@@ -19,11 +21,11 @@ Doel:
 
 **CD = Continuous Delivery of Continuous Deployment**
 
-#### Continuous Delivery
+`Continuous Delivery`
 
 De software wordt automatisch voorbereid voor release, maar een mens beslist nog wanneer de productie-release gebeurt.
 
-#### Continuous Deployment
+`Continuous Deployment`
 
 Elke succesvolle wijziging wordt automatisch live gezet zonder handmatige tussenkomst.
 
@@ -53,6 +55,8 @@ Dat betekent:
 Er is dus géén handmatige goedkeuring meer.
 
 # Aanpak Deel 1
+***
+
 **1. Eerst heb ik een nieuwe repo gemaakt op Github en daarna heb ik die lokaal gecloned.**
 <img width="936" height="294" alt="Schermafbeelding 2026-05-19 142311" src="https://github.com/user-attachments/assets/e874d38b-c837-4c18-bdfe-f60568aa9211" />
 
