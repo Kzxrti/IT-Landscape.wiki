@@ -7,7 +7,7 @@ CI CD
 De repo was met hoofdletters maar toen merkte ik problemen dus heb ik alles naar kleine letters omgezet.
 
 **2. Daarna heb ik een app.js en een package.json aangemaakt met volgende inhoud:**
-<img width="767" height="486" alt="image" src="https://github.com/user-attachments/assets/78530941-dc26-4cb3-81f8-ad5caceb8554" />
+<img width="742" height="522" alt="image" src="https://github.com/user-attachments/assets/793e8636-f3dd-47d3-a3fa-456784f392bc" />
 <img width="551" height="318" alt="image" src="https://github.com/user-attachments/assets/dbc42731-51ed-4d99-bac0-adbe3a4e1108" />
 
 **3. Vervolgens heb ik een dockerfile gemaakt met volgende inhoud:**
@@ -34,7 +34,7 @@ En was het ook effectief op github:
 **6. Hierna heb ik een .yml file gemaakt in de folder .github/workflows. De Github Actions start enkel als de .yml in deze folder staat.**
 <img width="867" height="813" alt="image" src="https://github.com/user-attachments/assets/6d3a24b2-8ab7-4b0d-8b7b-a0397f1efa68" />
 
-Op lijn 29 en 33 zie je dat ik de repository naam gehardcoded heb. Dit komt omdat hij telkens een error gaf bij het feit dat mijn username met een hoofdletter begint: Kzxrti. 
+Op lijn 29 en 33 zie je dat ik kzxrti heb geschreven. Dit komt omdat hij telkens een error gaf bij het feit dat mijn username met een hoofdletter K begint: Kzxrti. 
 <img width="1142" height="170" alt="image" src="https://github.com/user-attachments/assets/745abf9a-2ec5-41a5-abca-b942daf69737" />
 
 **7. Volgende commandos zijn uitgevoerd geweest:**
@@ -58,6 +58,7 @@ Ik had nu iets aangepast in de app.js en zie je dat hij een nieuwe image had aan
 
 
 Bij de actions staat hij tevens genoteerd: 
+
 <img width="854" height="481" alt="image" src="https://github.com/user-attachments/assets/6e4236ff-9d05-432c-b9ff-aaf3f75810ea" />
 
 <img width="1050" height="462" alt="image" src="https://github.com/user-attachments/assets/43ba9059-56fa-4230-a1d6-cac17a456b07" />
