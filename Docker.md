@@ -332,6 +332,8 @@ Dit bestand gebruik je met Docker Compose om 2 containers tegelijk te starten:
 
 WordPress is een CMS. Hierover later meer.
 
+Hier stap voor stap de uitleg wat deze code juist doet:
+
 **version: '3.3'**
 * Versie van Docker Compose syntax
 * Bepaalt welke features beschikbaar zijn
